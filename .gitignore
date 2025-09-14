@@ -1,0 +1,5 @@
+venv/ # venv packages
+__pycache__/ # python cache
+.ipynb_checkpoints/ # jupyter autosave
+*.pyc # compiled python
+.DS_Store
